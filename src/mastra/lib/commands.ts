@@ -503,6 +503,23 @@ export async function publishInlineReview(
       comments,
     );
   } catch (error) {
+    if (
+      config.prAgent.github.tryFixInvalidInlineComments &&
+      event !== "COMMENT"
+    ) {
+      try {
+        return await createPullRequestReview(
+          owner,
+          repo,
+          pullNumber,
+          markdown,
+          "COMMENT",
+          comments,
+        );
+      } catch {
+        // Fall through to the configured normal-comment fallback.
+      }
+    }
     if (!config.prAgent.github.tryFixInvalidInlineComments) throw error;
     return addIssueComment(owner, repo, pullNumber, markdown);
   }
