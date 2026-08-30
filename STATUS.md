@@ -52,7 +52,7 @@ The deterministic test suite currently covers diff numbering, deletion handling,
 
 ## Repository visibility
 
-The working directory is not currently an initialized Git repository, has no remote, and is not a public GitHub repository. Publishing requires an explicit owner and repository name, followed by a human review of the source, fixtures, and third-party notices.
+The project is now published at [mfang0126/mastra-pr-review-agent](https://github.com/mfang0126/mastra-pr-review-agent) as a public GitHub repository. Self-test pull request [#1](https://github.com/mfang0126/mastra-pr-review-agent/pull/1) remains open as a repeatable fixture and must not be merged.
 
 ## Next steps
 

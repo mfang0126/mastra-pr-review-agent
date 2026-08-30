@@ -110,9 +110,7 @@ The local deterministic suite covers diff numbering, deletion handling, context 
 
 ## Public repository status
 
-This workspace is currently a local folder, not an initialized Git repository. It has no GitHub remote and is therefore not public yet. No public repository was created automatically because the target GitHub owner and repository name were not specified.
-
-To publish it later, initialize Git, create a public GitHub repository under the intended owner, add it as `origin`, review the files and licenses, then push the branch. Do not commit `.env`, API keys, GitHub tokens, or generated Mastra state.
+This project is published as the public repository [mfang0126/mastra-pr-review-agent](https://github.com/mfang0126/mastra-pr-review-agent). The retained self-test pull request is [#1](https://github.com/mfang0126/mastra-pr-review-agent/pull/1) and must remain open. Do not commit `.env`, API keys, GitHub tokens, or generated Mastra state.
 
 ## References
 

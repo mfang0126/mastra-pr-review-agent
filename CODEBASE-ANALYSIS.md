@@ -150,4 +150,4 @@ The repository is an independent implementation. It uses public PR-Agent behavio
 
 ## Repository status
 
-This working directory is not currently an initialized Git repository and has no remote. It is not a public GitHub repository yet. Publishing should be a separate explicit step after reviewing source provenance, fixtures, environment handling, and the test PR links.
+The project is published at [mfang0126/mastra-pr-review-agent](https://github.com/mfang0126/mastra-pr-review-agent) as a public GitHub repository. Self-test pull request [#1](https://github.com/mfang0126/mastra-pr-review-agent/pull/1) remains open; review it as a fixture and do not merge it.

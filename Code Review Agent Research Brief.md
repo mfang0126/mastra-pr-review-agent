@@ -8,7 +8,7 @@ The practical path is a small, self-hosted Mastra application that borrows the u
 
 The MVP is now implemented for GitHub pull requests. It has a deterministic preprocessing layer, Mastra agents and workflows, OpenRouter model calls, local review skills, structured Zod output, and a CLI that can run output-only or publish selected results. A public read-only pull request is retained as a repeatable smoke fixture.
 
-The current workspace is not a Git repository and has no remote, so it is not a public repository yet. Publishing needs an explicit owner and repository name plus a review of source provenance and third-party notices.
+The project is now published at [mfang0126/mastra-pr-review-agent](https://github.com/mfang0126/mastra-pr-review-agent) as a public repository. Self-test pull request [#1](https://github.com/mfang0126/mastra-pr-review-agent/pull/1) remains open as a repeatable fixture. Source provenance and third-party notices are documented in the repository.
 
 ## 1. Research question
 
