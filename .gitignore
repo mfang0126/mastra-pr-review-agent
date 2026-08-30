@@ -1,0 +1,11 @@
+node_modules/
+.mastra/
+mastra.db
+mastra.db-shm
+mastra.db-wal
+src/mastra/public/mastra.db*
+.env
+.env.local
+dist/
+coverage/
+.DS_Store

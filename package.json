@@ -1,0 +1,38 @@
+{
+  "name": "mastra-pr-review-agent",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A Mastra-based PR-Agent style code review MVP.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "dev": "mastra dev",
+    "build": "mastra build",
+    "start": "mastra start",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/**/*.test.ts",
+    "lint": "prettier --check \"src/**/*.ts\" \"scripts/**/*.ts\" \"tests/**/*.ts\" package.json tsconfig.json AGENTS.md \"workspace/skills/**/*.md\"",
+    "format": "prettier --write .",
+    "review": "tsx scripts/review.ts"
+  },
+  "dependencies": {
+    "@mastra/core": "^1.63.2",
+    "@mastra/libsql": "^1.22.2",
+    "@mastra/loggers": "^1.3.0",
+    "@mastra/memory": "^1.28.1",
+    "@openrouter/ai-sdk-provider": "^3.0.0",
+    "js-tiktoken": "^1.0.21",
+    "smol-toml": "^1.8.0",
+    "zod": "^4.5.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.7",
+    "mastra": "^1.27.2",
+    "prettier": "^3.8.1",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}
