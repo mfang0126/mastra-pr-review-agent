@@ -9,6 +9,14 @@ Test inputs are intentionally kept in the repository so future changes can be re
   - Useful for: `review`, `improve`, `describe`, `ask`, `ask_line`, `generate_labels`, and `update_changelog`.
   - Expected characteristics: documentation classification, no source-code security regression, file walkthrough, label generation, and TODO detection in examples.
 
+## Repository self-test PR
+
+- [mfang0126/mastra-pr-review-agent#1](https://github.com/mfang0126/mastra-pr-review-agent/pull/1)
+  - Branch: `test/self-review`
+  - Change shape: intentionally unsafe outbound URL helper with a TODO marker.
+  - Useful for: security findings, changed-file and new-file line anchors, TODO coverage, and an end-to-end review of this repository itself.
+  - Keep open and do not merge; it is a repeatable review fixture.
+
 ## Smoke-test record
 
 The canonical PR has been exercised with:
