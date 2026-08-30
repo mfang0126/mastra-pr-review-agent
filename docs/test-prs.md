@@ -27,9 +27,12 @@ improve             passed: suggestions, second-pass filtering, and score rankin
 describe            passed: title, type, summary, walkthrough, labels, and diagram
 generate_labels     passed: semantic label output
 update_changelog    passed: Markdown output with no repository write
+self-review PR #1    passed: normal comment, formal review, and inline discussion
 ```
 
 The smoke tests use `OPENROUTER_API_KEY` from `~/.hermes/.env`. GitHub write tests are intentionally not run against the public fixture by default. To test writes safely, use a disposable fork and provide `GITHUB_TOKEN` with explicit write flags.
+
+For self-testing, GitHub rejects `REQUEST_CHANGES` when the reviewer is also the pull-request author. The implementation retries as a `COMMENT` review with inline comments before falling back to a normal issue comment; this behavior was verified on self-test PR #1.
 
 ## Deterministic local tests
 
